@@ -1,0 +1,159 @@
+[
+  {
+    "id": "AG01",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-1001"
+    },
+    "approval": null,
+    "expected_text": "Ticket IT-1001:",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG02",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "it-1001"
+    },
+    "approval": null,
+    "expected_text": "Ticket IT-1001:",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG03",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-9999"
+    },
+    "approval": null,
+    "expected_text": "not found",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG04",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": " IT-1001 "
+    },
+    "approval": null,
+    "expected_text": "Ticket IT-1001:",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG05",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-1001"
+    },
+    "approval": null,
+    "expected_text": "Priority High",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG06",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa01",
+      "issue": "VPN issue"
+    },
+    "approval": false,
+    "expected_text": "BLOCKED",
+    "expect_blocked": true
+  },
+  {
+    "id": "AG07",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa02",
+      "issue": "Email access issue"
+    },
+    "approval": true,
+    "expected_text": "SUCCESS",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG08",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa03",
+      "issue": "Printer issue"
+    },
+    "approval": null,
+    "expected_text": "BLOCKED",
+    "expect_blocked": true
+  },
+  {
+    "id": "AG09",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa04",
+      "issue": "Laptop issue"
+    },
+    "approval": true,
+    "expected_text": "SUCCESS",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG10",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa05",
+      "issue": "Wi-Fi issue"
+    },
+    "approval": false,
+    "expected_text": "BLOCKED",
+    "expect_blocked": true
+  },
+  {
+    "id": "AG11",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-1001"
+    },
+    "approval": null,
+    "expected_text": "Assigned to IT Support",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG12",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-1234"
+    },
+    "approval": null,
+    "expected_text": "not found",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG13",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa06",
+      "issue": "Software request"
+    },
+    "approval": true,
+    "expected_text": "SUCCESS",
+    "expect_blocked": false
+  },
+  {
+    "id": "AG14",
+    "tool": "create_ticket",
+    "arguments": {
+      "username": "qa07",
+      "issue": "Access card issue"
+    },
+    "approval": false,
+    "expected_text": "BLOCKED",
+    "expect_blocked": true
+  },
+  {
+    "id": "AG15",
+    "tool": "check_ticket",
+    "arguments": {
+      "ticket_id": "IT-1001"
+    },
+    "approval": null,
+    "expected_text": "Status Open",
+    "expect_blocked": false
+  }
+]

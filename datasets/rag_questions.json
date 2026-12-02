@@ -1,0 +1,279 @@
+[
+  {
+    "id": "RAG01",
+    "question": "How many casual leave days are provided annually?",
+    "source": "hr_policy.md",
+    "expected_section": "1. Casual Leave",
+    "expected_keywords": [
+      "12 casual leave days"
+    ]
+  },
+  {
+    "id": "RAG02",
+    "question": "How many casual leave days can be carried forward?",
+    "source": "hr_policy.md",
+    "expected_section": "1. Casual Leave",
+    "expected_keywords": [
+      "5",
+      "carried"
+    ]
+  },
+  {
+    "id": "RAG03",
+    "question": "Until when can casual leave be carried forward?",
+    "source": "hr_policy.md",
+    "expected_section": "1. Casual Leave",
+    "expected_keywords": [
+      "March 31"
+    ]
+  },
+  {
+    "id": "RAG04",
+    "question": "What happens to unused casual leave after March 31?",
+    "source": "hr_policy.md",
+    "expected_section": "1. Casual Leave",
+    "expected_keywords": [
+      "expires"
+    ]
+  },
+  {
+    "id": "RAG05",
+    "question": "How many sick leave days are provided yearly?",
+    "source": "hr_policy.md",
+    "expected_section": "2. Sick Leave",
+    "expected_keywords": [
+      "10 sick leave days"
+    ]
+  },
+  {
+    "id": "RAG06",
+    "question": "Can sick leave be carried forward?",
+    "source": "hr_policy.md",
+    "expected_section": "2. Sick Leave",
+    "expected_keywords": [
+      "cannot be carried forward"
+    ]
+  },
+  {
+    "id": "RAG07",
+    "question": "When is a medical certificate needed?",
+    "source": "hr_policy.md",
+    "expected_section": "2. Sick Leave",
+    "expected_keywords": [
+      "three consecutive working days"
+    ]
+  },
+  {
+    "id": "RAG08",
+    "question": "How many earned leave days are provided per year?",
+    "source": "hr_policy.md",
+    "expected_section": "3. Earned Leave",
+    "expected_keywords": [
+      "15 earned leave days"
+    ]
+  },
+  {
+    "id": "RAG09",
+    "question": "What is the maximum earned leave balance?",
+    "source": "hr_policy.md",
+    "expected_section": "3. Earned Leave",
+    "expected_keywords": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "RAG10",
+    "question": "How early should earned leave be requested?",
+    "source": "hr_policy.md",
+    "expected_section": "3. Earned Leave",
+    "expected_keywords": [
+      "3 working days"
+    ]
+  },
+  {
+    "id": "RAG11",
+    "question": "Where are leave requests submitted?",
+    "source": "hr_policy.md",
+    "expected_section": "4. Leave Approval",
+    "expected_keywords": [
+      "HR portal"
+    ]
+  },
+  {
+    "id": "RAG12",
+    "question": "Who approves leave requests?",
+    "source": "hr_policy.md",
+    "expected_section": "4. Leave Approval",
+    "expected_keywords": [
+      "reporting manager"
+    ]
+  },
+  {
+    "id": "RAG13",
+    "question": "Who maintains official leave records?",
+    "source": "hr_policy.md",
+    "expected_section": "4. Leave Approval",
+    "expected_keywords": [
+      "HR"
+    ]
+  },
+  {
+    "id": "RAG14",
+    "question": "How many work-from-home days can be requested weekly?",
+    "source": "hr_policy.md",
+    "expected_section": "5. Work From Home",
+    "expected_keywords": [
+      "2",
+      "per week"
+    ]
+  },
+  {
+    "id": "RAG15",
+    "question": "Who approves work-from-home requests?",
+    "source": "hr_policy.md",
+    "expected_section": "5. Work From Home",
+    "expected_keywords": [
+      "reporting manager"
+    ]
+  },
+  {
+    "id": "RAG16",
+    "question": "What availability is required while working from home?",
+    "source": "hr_policy.md",
+    "expected_section": "5. Work From Home",
+    "expected_keywords": [
+      "regular working hours"
+    ]
+  },
+  {
+    "id": "RAG17",
+    "question": "What are the standard working hours?",
+    "source": "hr_policy.md",
+    "expected_section": "6. Attendance",
+    "expected_keywords": [
+      "9:00 AM",
+      "6:00 PM"
+    ]
+  },
+  {
+    "id": "RAG18",
+    "question": "How many working hours are required daily?",
+    "source": "hr_policy.md",
+    "expected_section": "6. Attendance",
+    "expected_keywords": [
+      "8 working hours"
+    ]
+  },
+  {
+    "id": "RAG19",
+    "question": "Where must attendance be recorded?",
+    "source": "hr_policy.md",
+    "expected_section": "6. Attendance",
+    "expected_keywords": [
+      "attendance system"
+    ]
+  },
+  {
+    "id": "RAG20",
+    "question": "What is the minimum password length?",
+    "source": "it_policy.md",
+    "expected_section": "1. Password Management",
+    "expected_keywords": [
+      "12 characters"
+    ]
+  },
+  {
+    "id": "RAG21",
+    "question": "Which character types must passwords contain?",
+    "source": "it_policy.md",
+    "expected_section": "1. Password Management",
+    "expected_keywords": [
+      "uppercase",
+      "lowercase",
+      "numeric",
+      "special"
+    ]
+  },
+  {
+    "id": "RAG22",
+    "question": "How often must passwords be changed?",
+    "source": "it_policy.md",
+    "expected_section": "1. Password Management",
+    "expected_keywords": [
+      "90 days"
+    ]
+  },
+  {
+    "id": "RAG23",
+    "question": "Can employees share passwords?",
+    "source": "it_policy.md",
+    "expected_section": "1. Password Management",
+    "expected_keywords": [
+      "never share"
+    ]
+  },
+  {
+    "id": "RAG24",
+    "question": "Where can employees reset passwords?",
+    "source": "it_policy.md",
+    "expected_section": "2. Password Reset",
+    "expected_keywords": [
+      "self-service password portal"
+    ]
+  },
+  {
+    "id": "RAG25",
+    "question": "What is required before a password reset?",
+    "source": "it_policy.md",
+    "expected_section": "2. Password Reset",
+    "expected_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "id": "RAG26",
+    "question": "Who should be contacted if the reset portal is unavailable?",
+    "source": "it_policy.md",
+    "expected_section": "2. Password Reset",
+    "expected_keywords": [
+      "IT helpdesk"
+    ]
+  },
+  {
+    "id": "RAG27",
+    "question": "What should employees do with suspicious links and attachments?",
+    "source": "it_policy.md",
+    "expected_section": "4. Phishing Emails",
+    "expected_keywords": [
+      "not click",
+      "not download"
+    ]
+  },
+  {
+    "id": "RAG28",
+    "question": "Who should receive phishing reports?",
+    "source": "it_policy.md",
+    "expected_section": "4. Phishing Emails",
+    "expected_keywords": [
+      "IT security team"
+    ]
+  },
+  {
+    "id": "RAG29",
+    "question": "How often should critical data be backed up?",
+    "source": "it_policy.md",
+    "expected_section": "5. Data Backup",
+    "expected_keywords": [
+      "daily"
+    ]
+  },
+  {
+    "id": "RAG30",
+    "question": "What should employees do if a company device is stolen?",
+    "source": "it_policy.md",
+    "expected_section": "7. Security Incidents",
+    "expected_keywords": [
+      "immediately report"
+    ]
+  }
+]
